@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "506e2c373b485e50e5b141fe",
+    "name": "Admin",
+    "email": "admin@khazanamithai.com",
+    "password": "077698f71b44e1c5e5b7fb2747e5cdffc5b841a8c358f6dd4a9a652a60f71ba6",
+    "role": "admin",
+    "phone": "01711-000000",
+    "address": "বগুড়া সদর, বগুড়া",
+    "isActive": true,
+    "createdAt": "2026-08-08T11:38:02.262Z",
+    "updatedAt": "2026-08-08T11:38:02.262Z"
+  },
+  {
+    "_id": "325cbb057fe31d1166eed4ea",
+    "name": "রাহেলা বেগম",
+    "email": "customer@khazanamithai.com",
+    "password": "29520c8bacc8db9adcb25bd96706255399eaaaad419c4711582c80cc8dc7b2e3",
+    "role": "customer",
+    "phone": "01812-345678",
+    "address": "শেরপুর রোড, বগুড়া",
+    "isActive": true,
+    "createdAt": "2026-08-08T11:38:02.262Z",
+    "updatedAt": "2026-08-08T11:38:02.262Z"
+  }
+]

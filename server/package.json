@@ -1,0 +1,7 @@
+{
+  "name": "khazana-mithai-server",
+  "version": "1.0.0",
+  "description": "Khazana Mithai E-commerce & CRM REST API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "seed": "node utils/seed.js" }
+}

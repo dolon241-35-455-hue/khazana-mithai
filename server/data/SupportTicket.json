@@ -1,0 +1,35 @@
+[
+  {
+    "_id": "9661bc42364e06d07332f5da",
+    "userId": "325cbb057fe31d1166eed4ea",
+    "customerName": "রাহেলা বেগম",
+    "customerEmail": "customer@khazanamithai.com",
+    "subject": "অর্ডার ডেলিভারি সম্পর্কে",
+    "category": "অর্ডার",
+    "message": "আমার অর্ডারটি কখন ডেলিভারি হবে? ২ দিন হয়ে গেছে।",
+    "status": "In Progress",
+    "replies": [
+      {
+        "sender": "admin",
+        "senderName": "Admin",
+        "message": "আপনার অর্ডারটি প্রক্রিয়াধীন আছে। আগামীকালের মধ্যে ডেলিভারি হয়ে যাবে। ধন্যবাদ।",
+        "createdAt": "2026-08-08T11:38:02.262Z"
+      }
+    ],
+    "createdAt": "2026-08-08T11:38:02.262Z",
+    "updatedAt": "2026-08-08T11:38:02.262Z"
+  },
+  {
+    "_id": "2e585d1168c4ab195db1ed8a",
+    "userId": "325cbb057fe31d1166eed4ea",
+    "customerName": "রাহেলা বেগম",
+    "customerEmail": "customer@khazanamithai.com",
+    "subject": "মিষ্টি দইয়ের মেয়াদ",
+    "category": "পণ্য",
+    "message": "মিষ্টি দই কতদিন ভালো থাকে? ফ্রিজে রাখলে কতদিন?",
+    "status": "Open",
+    "replies": [],
+    "createdAt": "2026-08-08T11:38:02.262Z",
+    "updatedAt": "2026-08-08T11:38:02.262Z"
+  }
+]
